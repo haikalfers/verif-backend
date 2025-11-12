@@ -1,0 +1,24 @@
+# Node dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+server.log
+
+# Environment
+.env
+
+# Uploads dan file hasil generate
+uploads/
+*.pdf
+
+# Build / dist jika nanti ada
+dist/
+build/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
